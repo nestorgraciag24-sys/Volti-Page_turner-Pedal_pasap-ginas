@@ -1,0 +1,12 @@
+# Arduino / PlatformIO
+build/
+.pio/
+.vscode/
+
+# Sistema / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Copias de seguridad de Fusion / Fusion backups
+*.f3d.bak
