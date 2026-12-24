@@ -7,7 +7,7 @@
 | | | |
 | --- | --- | --- |
 | <img src="images/volti_tres_cuartos.jpg" width="260"> | <img src="images/volti_lateral.jpg" width="260"> | <img src="images/volti_interior.jpg" width="260"> |
-| <img src="images/prototipo_protoboard.jpg" width="260"> | <img src="images/prototipo_v1.jpg" width="260"> | |
+| <img src="images/prototipo_protoboard.jpg" width="260"> |
 | Prototipo en protoboard / Breadboard prototype |
 
 *Fotos de la V2 / Photos show V2.*
